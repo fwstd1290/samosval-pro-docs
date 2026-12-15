@@ -52,7 +52,7 @@ fun DocsScreen(modifier: Modifier = Modifier, startUrl: String = DOCS_URL) {
             modifier = Modifier.fillMaxSize(),
             factory = { ctx ->
                 WebView(ctx).apply {
-                    settings.javaScriptEnabled = true   // docsify - это JavaScript
+                    settings.javaScriptEnabled = true
                     settings.domStorageEnabled = true
                     settings.cacheMode = WebSettings.LOAD_DEFAULT
                     settings.useWideViewPort = true
